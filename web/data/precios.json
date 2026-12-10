@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-09T19:03:55+00:00",
+ "generado": "2026-12-10T20:58:33+00:00",
  "supermercados": [
   {
    "id": "mercadona",
    "nombre": "Mercadona",
    "ok": true,
    "parcial": false,
-   "actualizado": "2026-12-09T19:03:55+00:00",
+   "actualizado": "2026-12-10T20:58:33+00:00",
    "encontrados": 34
   },
   {
@@ -14,7 +14,7 @@
    "nombre": "Dia",
    "ok": true,
    "parcial": false,
-   "actualizado": "2026-12-09T19:03:55+00:00",
+   "actualizado": "2026-12-10T20:58:33+00:00",
    "encontrados": 34
   },
   {
@@ -22,23 +22,23 @@
    "nombre": "Aldi",
    "ok": true,
    "parcial": false,
-   "actualizado": "2026-12-09T19:03:55+00:00",
-   "encontrados": 22
+   "actualizado": "2026-12-10T20:58:33+00:00",
+   "encontrados": 23
   },
   {
    "id": "alcampo",
    "nombre": "Alcampo",
    "ok": true,
    "parcial": true,
-   "actualizado": "2026-12-09T19:03:55+00:00",
+   "actualizado": "2026-12-10T20:58:33+00:00",
    "encontrados": 34
   },
   {
    "id": "ahorramas",
    "nombre": "Ahorramás",
-   "ok": false,
+   "ok": true,
    "parcial": false,
-   "actualizado": "2026-12-07T17:11:25+00:00",
+   "actualizado": "2026-12-10T20:58:33+00:00",
    "encontrados": 34
   }
  ],
@@ -60,7 +60,7 @@
      "image": "https://prod-mercadona.imgix.net/images/da2348eb6ffa595fbfdbe66367bcad3c.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Brik 1 l",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "504",
@@ -72,7 +72,7 @@
      "image": "https://www.dia.es/product_images/504/504_ISO_0_ES.jpg",
      "brand": "Dia Láctea",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "80500",
@@ -84,7 +84,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/04/04_50/805_pack_0_0_es_es_leche_semidesnatada_brick_2026_cw07.png",
      "brand": "MILSANI®",
      "format": "1 l unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "99235",
@@ -96,7 +96,7 @@
      "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/350c21b5-ea36-4936-bb32-ae878be05aac/300x300.jpg",
      "brand": "L.R.",
      "format": "1000ml",
-     "fecha": "2026-12-05"
+     "fecha": "2026-12-10"
     },
     "ahorramas": {
      "product_id": "70865",
@@ -108,7 +108,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dwa50b4e76/Assets/070865_C1C1/large/b/2/0/b/b20b3016bdba1f1b2c393daf1fd36cf75730af50_070865_C1C1.JPG?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -129,7 +129,7 @@
      "image": "https://prod-mercadona.imgix.net/images/a731a91252722a3a9cb5856ae8f7d282.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Brik 1 l",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "608",
@@ -141,7 +141,7 @@
      "image": "https://www.dia.es/product_images/608/608_ISO_0_ES.jpg",
      "brand": "Dia Láctea",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "80000",
@@ -153,7 +153,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/04/04_50/800_pack_0_0_es_es_leche_entera_brick_2026_cw07.png",
      "brand": "MILSANI®",
      "format": "1 l unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "99232",
@@ -165,7 +165,7 @@
      "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/2228d0d2-cadd-4294-ac70-0f22dc4a455f/300x300.jpg",
      "brand": "L.R.",
      "format": "1000ml",
-     "fecha": "2026-12-05"
+     "fecha": "2026-12-10"
     },
     "ahorramas": {
      "product_id": "70864",
@@ -177,7 +177,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dwcd0a63e6/Assets/070864_C1C1/large/9/1/a/5/91a52f546b160f71f8a575de1c68dca53a05069c_070864_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -198,7 +198,7 @@
      "image": "https://prod-mercadona.imgix.net/images/3a0b8ec917c50794e9aed65bbfea018b.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 24 ud",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "274009",
@@ -210,7 +210,7 @@
      "image": "https://www.dia.es/product_images/274009/274009_ISO_0_ES.jpg",
      "brand": "Dia",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "904493",
@@ -234,7 +234,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw7ccd5af9/Assets/031201_C1C1/large/1/6/0/6/1606fdf0c7c35653d6d25bc8845adabb9402c771_031201_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -255,7 +255,7 @@
      "image": "https://prod-mercadona.imgix.net/images/0689561ce98dba5c0b3ad43e69be0f5f.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Pack-6 0.75 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "310847",
@@ -267,7 +267,7 @@
      "image": "https://www.dia.es/product_images/310847/310847_ISO_0_ES.jpg",
      "brand": "Dia Láctea",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "952000",
@@ -279,7 +279,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/04/04_51/9520_pack_0_0_es_es_yogur_natural_2026_cw13.png",
      "brand": "MILSANI®",
      "format": "pack de 8 x 125 g",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "51414",
@@ -303,7 +303,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dwcca09896/Assets/088166_C1C1/large/0/d/c/c/0dcc8756efd603193e100bfef462ce2edd646bef_088166_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -324,7 +324,7 @@
      "image": "https://prod-mercadona.imgix.net/images/4c4ad20a9ebac8f92af9581840223d6f.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Pastilla 0.25 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "268200",
@@ -336,7 +336,7 @@
      "image": "https://www.dia.es/product_images/268200/268200_ISO_0_ES.jpg",
      "brand": "Dia Láctea",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "731700",
@@ -348,7 +348,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/04/04_83/7317_pack_0_0_es_es_mantequilla_ligera_2021_CW10.png",
      "brand": "MILSANI®",
      "format": "250 g unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "627997",
@@ -372,7 +372,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw705ed4f3/Assets/049516_C1C1/large/f/3/7/e/f37ebc33e982fc96d0694535a783c2b04eb544ae_049516_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -393,7 +393,7 @@
      "image": "https://prod-mercadona.imgix.net/images/aa127a068121be5a0a5dfd543ddb2fa0.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 0.4 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "20423",
@@ -405,7 +405,7 @@
      "image": "https://www.dia.es/product_images/20423/20423_ISO_0_ES.jpg",
      "brand": "Dia Láctea",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "601415200",
@@ -417,7 +417,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/04/04_84/6014152_pack_0_0_es_es_queso_rallado_fundir_2026_cw39.png",
      "brand": "MILSANI®",
      "format": "400 g unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "86129",
@@ -438,10 +438,10 @@
      "unit": "kg",
      "unit_price": 8.0,
      "url": "https://www.ahorramas.com/queso-emmental-rallado-alipende-200g-86932.html",
-     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dwef71f3e6/images/attributes/sinGluten.svg",
+     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dw07142189/images/attributes/sinGluten.svg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -462,31 +462,31 @@
      "image": "https://prod-mercadona.imgix.net/images/cd149804838dc230dad3c2a314cf2286.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Garrafa 3 l",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "266129",
      "name": "Aceite de oliva virgen extra Dia La Almazara del Olivar 3 L",
-     "price": 11.7,
+     "price": 11.4,
      "unit": "l",
-     "unit_price": 3.9,
+     "unit_price": 3.8,
      "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/266129",
      "image": "https://www.dia.es/product_images/266129/266129_ISO_0_ES.jpg",
      "brand": "Dia La Almazara del Olivar",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "662500",
      "name": "Aceite de oliva virgen extra",
-     "price": 11.25,
+     "price": 10.99,
      "unit": "l",
-     "unit_price": 3.75,
+     "unit_price": 3.66,
      "url": "https://www.aldi.es/producto/aceite-de-oliva-virgen-extra-662500.html",
-     "image": "https://s7g10.scene7.com/is/image/aldinord/6625_pack_0_0_es_es_aceite_oliva_virgen_extra_2026_cw31",
+     "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/09/09_52/6625_pack_0_0_es_es_aceite_oliva_virgen_extra_2026_cw31.png",
      "brand": "OLEARIA DEL OLIVAR®",
      "format": "3 l unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "29848",
@@ -510,7 +510,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw08821953/Assets/039956_C1C1/large/4/d/3/d/4d3d94dd9b94bd886681fe1c8ad24a1d55b17cfb_039956_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -531,31 +531,31 @@
      "image": "https://prod-mercadona.imgix.net/images/e6398afba1d032d2e1c0489fd727d2f6.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Garrafa 5 l",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "49894",
      "name": "Aceite refinado de girasol Diasol 5 L",
-     "price": 8.6,
+     "price": 8.65,
      "unit": "l",
-     "unit_price": 1.72,
+     "unit_price": 1.73,
      "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/49894",
      "image": "https://www.dia.es/product_images/49894/49894_ISO_0_ES.jpg",
      "brand": "Diasol",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "112000",
      "name": "Aceite refinado de girasol",
-     "price": 8.35,
+     "price": 8.55,
      "unit": "l",
-     "unit_price": 1.67,
+     "unit_price": 1.71,
      "url": "https://www.aldi.es/producto/aceite-refinado-de-girasol-112000.html",
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/09/09_52/1115_pack_0_0_es_es_acete_de_jirasol_2024_CW48.png",
      "brand": "OLEARIA DE SEMILLAS®",
      "format": "5 l unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "19821",
@@ -579,7 +579,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw714d303f/Assets/084582_C1C1/large/d/a/0/c/da0c4d208dba6eabc274cbcf4476612ad43a6614_084582_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -600,7 +600,7 @@
      "image": "https://prod-mercadona.imgix.net/images/0daf43fb5761b823ce83c985930c97c9.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 1 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "310496",
@@ -612,7 +612,19 @@
      "image": "https://www.dia.es/product_images/310496/310496_ISO_0_ES.jpg",
      "brand": "Dia Arrozona",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
+    },
+    "aldi": {
+     "product_id": "768700",
+     "name": "Arroz redondo",
+     "price": 1.09,
+     "unit": "kg",
+     "unit_price": 1.09,
+     "url": "https://www.aldi.es/producto/arroz-redondo-768700.html",
+     "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/09/09_54/7687_pack_0_0_es_es_box_arroz_redondo_2026_cw25.png",
+     "brand": "BON-RI®",
+     "format": "1 kg unidad",
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "204978",
@@ -636,7 +648,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dwa9069ed3/Assets/069384_C1C1/large/3/9/1/8/3918d18f84284acb4a06196730868e7e70759200_069384_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -657,7 +669,7 @@
      "image": "https://prod-mercadona.imgix.net/images/fb1aa0c038c08e68b8d2c7ac8900b9db.jpeg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 1 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "50973",
@@ -669,7 +681,7 @@
      "image": "https://www.dia.es/product_images/50973/50973_ISO_0_ES.jpg",
      "brand": "Dia Al Diante",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "793500",
@@ -678,10 +690,10 @@
      "unit": "kg",
      "unit_price": 1.15,
      "url": "https://www.aldi.es/producto/macarrones-793500.html",
-     "image": "https://s7g10.scene7.com/is/image/aldinord/7935_pack_0_0_es_es_box_macarrones_1kg_5530_2025_cw34",
+     "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/09/09_54/7935_pack_0_0_es_es_box_macarrones_1kg_5530_2025_cw34.png",
      "brand": "CUCINA®",
      "format": "1 kg unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "27254",
@@ -705,7 +717,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw521c412e/Assets/015908_C1C1/large/f/1/e/1/f1e1d0061e609b342c707b8d7fc9635cc3ebc975_015908_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -726,7 +738,7 @@
      "image": "https://prod-mercadona.imgix.net/images/a88886e2672bdbcf24be02cb8ecddf2f.jpeg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 1 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "52208",
@@ -738,7 +750,7 @@
      "image": "https://www.dia.es/product_images/52208/52208_ISO_0_ES.jpg",
      "brand": "Dia Al Diante",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "793700",
@@ -750,7 +762,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/09/09_54/7937_pack_0_0_es_es_box_spaghetti_1kg_2480_2025_CW19.png",
      "brand": "CUCINA®",
      "format": "1 kg unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "28148",
@@ -774,7 +786,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dwfd6713a7/Assets/073146_C1C1/large/e/4/c/2/e4c29e96b042e54121e440708c4afcf532cdbfc8_073146_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -795,7 +807,7 @@
      "image": "https://prod-mercadona.imgix.net/images/80c08ddcd236321ea41242268903726b.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 1 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "158",
@@ -807,7 +819,7 @@
      "image": "https://www.dia.es/product_images/158/158_ISO_0_ES.jpg",
      "brand": "Dia Vegecampo",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "500200",
@@ -819,7 +831,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/09/09_54/5002_pack_0_0_es_es_lenteja_bolsa_2026_cw35.png",
      "brand": "EL CULTIVADOR®",
      "format": "1 kg unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "212313",
@@ -843,7 +855,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw67513bdb/Assets/077272_C1C1/large/e/c/b/5/ecb5b376e965e4746e6c850b045ef3fe266f9f3d_077272_C1C1.JPG?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -864,7 +876,7 @@
      "image": "https://prod-mercadona.imgix.net/images/b8b807948038c4b64791632f799e9bd8.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Tarro 0.57 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "1232",
@@ -876,7 +888,7 @@
      "image": "https://www.dia.es/product_images/1232/1232_ISO_0_ES.jpg",
      "brand": "Dia Vegecampo",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "501000",
@@ -888,7 +900,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/09/09_47/5010_pack_0_0_es_es_box_garbanzos_cocidos_extra_2026_cw17.png",
      "brand": "ALL SEASONS®",
      "format": "400 g peso esc. unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "24475",
@@ -909,10 +921,10 @@
      "unit": "kg",
      "unit_price": 2.0,
      "url": "https://www.ahorramas.com/garbanzo-cocido-alipende-400g-60125.html",
-     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dwef71f3e6/images/attributes/sinGluten.svg",
+     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dw07142189/images/attributes/sinGluten.svg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -933,7 +945,7 @@
      "image": "https://prod-mercadona.imgix.net/images/117a2a2230b103f17b50e07a73a8fc38.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Bote 0.8 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "13105",
@@ -945,7 +957,7 @@
      "image": "https://www.dia.es/product_images/13105/13105_ISO_0_ES.jpg",
      "brand": "Dia Vegecampo",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "505200",
@@ -957,7 +969,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/09/09_47/5052_pack_0_0_es_es_tomate_triturado_800_2025_CW10.png",
      "brand": "ALL SEASONS®",
      "format": "800 g peso esc. unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "98183",
@@ -978,10 +990,10 @@
      "unit": "kg",
      "unit_price": 1.25,
      "url": "https://www.ahorramas.com/tomate-triturado-sin-gluten-categoria-extra-alipende-800-g-95858.html",
-     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dwef71f3e6/images/attributes/sinGluten.svg",
+     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dw07142189/images/attributes/sinGluten.svg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1002,7 +1014,7 @@
      "image": "https://prod-mercadona.imgix.net/images/e589c8259daf4b9335098fb9ade7ee09.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Pack-3 1.2 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "128657",
@@ -1014,7 +1026,7 @@
      "image": "https://www.dia.es/product_images/128657/128657_ISO_0_ES.jpg",
      "brand": "Dia Vegecampo",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "506400",
@@ -1026,19 +1038,19 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/09/09_52/5064_pack_0_0_es_es_tomate_frito_frasco_550ml_2025_cw25.png",
      "brand": "ALL SEASONS®",
      "format": "550 g unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "431131",
      "name": "PRODUCTO ECONÓMICO ALCAMPO Tomate frito elaborado sin gluten brik de 390 g.",
-     "price": 0.51,
+     "price": 0.49,
      "unit": "kg",
-     "unit_price": 1.31,
+     "unit_price": 1.26,
      "url": "https://www.compraonline.alcampo.es/products/producto-economico-alcampo-tomate-frito-elaborado-sin-gluten-brik-de-390-g/431131",
      "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/2e0700b5-21ef-4327-be5b-5c42fe49d43f/300x300.jpg",
      "brand": "PRODUCTO ECONÓMICO ALCAMPO",
      "format": "390g",
-     "fecha": "2026-12-04"
+     "fecha": "2026-12-10"
     },
     "ahorramas": {
      "product_id": "54138",
@@ -1047,10 +1059,10 @@
      "unit": "kg",
      "unit_price": 1.13,
      "url": "https://www.ahorramas.com/tomate-frito-origen-nacional-sin-gluten-alipende-p3-400g-54138.html",
-     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dwef71f3e6/images/attributes/sinGluten.svg",
+     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dw07142189/images/attributes/sinGluten.svg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1071,7 +1083,7 @@
      "image": "https://prod-mercadona.imgix.net/images/2c06dcbb4643e6b4447d5d064c4eb6a5.jpeg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Lata 0.9 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "262432",
@@ -1083,7 +1095,7 @@
      "image": "https://www.dia.es/product_images/262432/262432_ISO_0_ES.jpg",
      "brand": "Dia Mari Marinera",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "522200",
@@ -1095,7 +1107,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/09/09_82/5222_pack_0_0_es_es_atun_en_aceite_de_girasol_2019_CW40.png",
      "brand": "SAL DE PLATA®",
      "format": "650 g peso esc. unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "905338",
@@ -1107,7 +1119,7 @@
      "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/e97da62a-9965-408b-a962-d94b7a055184/300x300.jpg",
      "brand": "BAYMAR",
      "format": "950g",
-     "fecha": "2026-12-04"
+     "fecha": "2026-12-10"
     },
     "ahorramas": {
      "product_id": "83612",
@@ -1119,7 +1131,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw23ebeeab/Assets/083612_C1C1/large/8/5/2/c/852c18fe279723303233cf82a5e5734024519d20_083612_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1140,7 +1152,7 @@
      "image": "https://prod-mercadona.imgix.net/images/cd28fdbaf0215b0189a06883c7e5262f.jpeg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 0.5 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "120826",
@@ -1152,7 +1164,7 @@
      "image": "https://www.dia.es/product_images/120826/120826_ISO_0_ES.jpg",
      "brand": "Dia Cafetería",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "601790100",
@@ -1164,19 +1176,19 @@
      "image": "https://s7g10.scene7.com/is/image/aldinord/6017901_pack_0_0_es_es_cafe_natural_molido_gold_2025_cw50",
      "brand": "BARISSIMO®",
      "format": "250 g unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "839208",
      "name": "PRODUCTO ECONÓMICO ALCAMPO Café molido mezcla 250 g",
-     "price": 2.37,
+     "price": 2.33,
      "unit": "kg",
-     "unit_price": 9.48,
+     "unit_price": 9.32,
      "url": "https://www.compraonline.alcampo.es/products/producto-economico-alcampo-cafe-molido-mezcla-250-g/839208",
      "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/b29d029a-1896-4afa-ae28-4775ea10f759/300x300.jpg",
      "brand": "PRODUCTO ECONÓMICO ALCAMPO",
      "format": "250g",
-     "fecha": "2026-12-04"
+     "fecha": "2026-12-10"
     },
     "ahorramas": {
      "product_id": "48072",
@@ -1188,7 +1200,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw5ff270dd/Assets/048072_C1C1/large/2/9/5/6/29569cc87642f4822e9f15101677449755870b40_048072_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1209,7 +1221,7 @@
      "image": "https://prod-mercadona.imgix.net/images/d4d149e50a08ff20835228b416a0484b.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 1 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "81798",
@@ -1221,7 +1233,7 @@
      "image": "https://www.dia.es/product_images/81798/81798_ISO_0_ES.jpg",
      "brand": "Dia",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "13662",
@@ -1233,19 +1245,19 @@
      "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/246f47ee-b72e-4828-be65-1e0826d0cfa0/300x300.jpg",
      "brand": "AZUCARERA",
      "format": "1000g",
-     "fecha": "2026-12-04"
+     "fecha": "2026-12-10"
     },
     "ahorramas": {
      "product_id": "54770",
      "name": "Azúcar blanco Azucarera 1kg",
-     "price": 0.9,
+     "price": 0.85,
      "unit": "kg",
-     "unit_price": 0.9,
+     "unit_price": 0.85,
      "url": "https://www.ahorramas.com/azucar-blanco-azucarera-1kg-54770.html",
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw5d25e9fa/Assets/054770_C1C1/large/1/0/3/7/10376488c51a4e63d0c608231db344b48bbb27d2_054770_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1266,7 +1278,7 @@
      "image": "https://prod-mercadona.imgix.net/images/0b290f38cd41af97c0c02d623a6ae539.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 5 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "505",
@@ -1278,7 +1290,7 @@
      "image": "https://www.dia.es/product_images/505/505_ISO_0_ES.jpg",
      "brand": "El Molino de Dia",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "835648",
@@ -1302,7 +1314,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dwae3c0315/Assets/088185_C1C1/large/5/4/4/8/5448cc0d3a19d41b57d72f30394dca19557fcb18_088185_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1323,7 +1335,7 @@
      "image": "https://prod-mercadona.imgix.net/images/11fb16cd4d93c1d07149041ae474faff.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 0.8 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "149293",
@@ -1335,7 +1347,7 @@
      "image": "https://www.dia.es/product_images/149293/149293_ISO_0_ES.jpg",
      "brand": "Dia Galleteca",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "181100",
@@ -1344,10 +1356,10 @@
      "unit": "kg",
      "unit_price": 1.61,
      "url": "https://www.aldi.es/producto/galletas-maria-dorada-181100.html",
-     "image": "https://s7g10.scene7.com/is/image/aldinord/1811_pack_0_0_es_es_galletas_maria_dorada_800g_2025_cw40",
+     "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/11/11_42/1811_pack_0_0_es_es_galletas_maria_dorada_800g_2025_cw40.png",
      "brand": "BISCOTTO®",
      "format": "800 g unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "526872",
@@ -1371,7 +1383,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw0da1965b/Assets/074048_C1C1/large/6/8/e/1/68e18d9791589a4e6a6dc6af6bf3171781baf9cf_074048_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1392,7 +1404,7 @@
      "image": "https://prod-mercadona.imgix.net/images/f26045084b08d8792979df13779e97d3.jpeg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 0.82 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "77955",
@@ -1404,7 +1416,7 @@
      "image": "https://www.dia.es/product_images/77955/77955_ISO_0_ES.jpg",
      "brand": "El Molino de Dia",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "249200",
@@ -1416,7 +1428,7 @@
      "image": "https://s7g10.scene7.com/is/image/aldinord/2492_pack_0_0_es_es_pan_de_molde_blanco_2024_cw19",
      "brand": "EL HORNO®",
      "format": "820 g unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "11739",
@@ -1440,7 +1452,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw48a64442/Assets/086818_C1C1/large/f/7/b/8/f7b8b77152d0cf5fc415bf9de365f1e1c834b743_086818_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1454,14 +1466,14 @@
     "mercadona": {
      "product_id": "3132",
      "name": "Plátano macho",
-     "price": 0.81,
+     "price": 0.78,
      "unit": "kg",
      "unit_price": 2.9,
      "url": "https://tienda.mercadona.es/product/3132/platano-macho-pieza",
      "image": "https://prod-mercadona.imgix.net/images/c22baa2a17de06fbf8477ef25392b7ca.jpg?fit=crop&h=300&w=300",
      "brand": null,
-     "format": "Pieza 0.28 kg",
-     "fecha": "2026-12-09"
+     "format": "Pieza 0.27 kg",
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "53584",
@@ -1473,7 +1485,7 @@
      "image": "https://www.dia.es/product_images/53584/53584_ISO_0_ES.jpg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "56644",
@@ -1488,16 +1500,16 @@
      "fecha": "2026-12-05"
     },
     "ahorramas": {
-     "product_id": "75248",
-     "name": "Plátano canario Gabaceras",
-     "price": 2.89,
+     "product_id": "44078",
+     "name": "Plátano canario bolsa",
+     "price": 2.95,
      "unit": "kg",
-     "unit_price": 2.89,
-     "url": "https://www.ahorramas.com/platano-canario-gabaceras-75248.html",
-     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dwa27085dc/images/weight.svg",
+     "unit_price": 2.95,
+     "url": "https://www.ahorramas.com/platano-canario-bolsa-44078.html",
+     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dw018074cb/images/weight.svg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1518,7 +1530,7 @@
      "image": "https://prod-mercadona.imgix.net/images/022fa8e1cd6c9d9ee18a41ed06d71c35.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "1.55 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "42085",
@@ -1530,7 +1542,7 @@
      "image": "https://www.dia.es/product_images/42085/42085_ISO_0_ES.jpg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "600237700",
@@ -1542,7 +1554,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/08/08_58/6002377_granel_0_1_es_es_manzana_royal_2025_cw49_can.png",
      "brand": null,
      "format": "1,5 kg unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "56761",
@@ -1566,7 +1578,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw0e56e55a/Assets/033156_C1C1/large/6/0/3/0/603037fe458e8a7c3aa73f06568b1ad896a7489a_159d2a69402942dfd1268195ac0316d26f0c62ea_033156_C1C1.png?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1587,7 +1599,7 @@
      "image": "https://prod-mercadona.imgix.net/images/77c6cfe5e86c514637493c47c429101d.jpeg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Malla 5 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "13627",
@@ -1599,7 +1611,7 @@
      "image": "https://www.dia.es/product_images/13627/13627_ISO_0_ES.jpg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "96004",
@@ -1623,7 +1635,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dwb5a35df3/Assets/068728_C1C1/large/6/7/b/4/67b4accfded365c262b1ae895bf5d4eaaf82e95c_068728_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1644,7 +1656,7 @@
      "image": "https://prod-mercadona.imgix.net/images/29e2448e80d5a23e8fc907138e551748.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Pieza 0.15 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "110",
@@ -1656,7 +1668,7 @@
      "image": "https://www.dia.es/product_images/110/110_ISO_0_ES.jpg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "55530",
@@ -1671,16 +1683,16 @@
      "fecha": "2026-12-06"
     },
     "ahorramas": {
-     "product_id": "39076",
-     "name": "Tomate rojo rama",
-     "price": 2.19,
+     "product_id": "90286",
+     "name": "Tomate 750g",
+     "price": 1.79,
      "unit": "kg",
-     "unit_price": 2.19,
-     "url": "https://www.ahorramas.com/tomate-rojo-rama-39076.html",
-     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dwa27085dc/images/weight.svg",
+     "unit_price": 2.39,
+     "url": "https://www.ahorramas.com/tomate-750g-90286.html",
+     "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dwe5555d17/Assets/090286_C1C1/large/8/c/7/9/8c79379d9b44d0de0eaf2ff6741948b971d709e6_090286_C1C1.png?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1701,7 +1713,7 @@
      "image": "https://prod-mercadona.imgix.net/images/a66b8d4177a91f7f219903267291e071.jpeg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Malla 5 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "296356",
@@ -1713,7 +1725,7 @@
      "image": "https://www.dia.es/product_images/296356/296356_ISO_0_ES.jpg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "50421",
@@ -1730,14 +1742,14 @@
     "ahorramas": {
      "product_id": "68080",
      "name": "Patata malla 5kg",
-     "price": 5.3,
+     "price": 4.3,
      "unit": "kg",
-     "unit_price": 1.06,
+     "unit_price": 0.86,
      "url": "https://www.ahorramas.com/patata-malla-5kg-68080.html",
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dwf3883ff5/Assets/068080_C1C1/large/0/a/f/c/0afc557bcb083d0c4a2141cea9f824810b9e54de_068080_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1758,7 +1770,7 @@
      "image": "https://prod-mercadona.imgix.net/images/d950590e426dca5e9531e1ff2809edb4.jpeg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Malla 1 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "11459",
@@ -1770,7 +1782,7 @@
      "image": "https://www.dia.es/product_images/11459/11459_ISO_0_ES.jpg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "74004",
@@ -1785,16 +1797,16 @@
      "fecha": "2026-12-07"
     },
     "ahorramas": {
-     "product_id": "99260",
-     "name": "Cebolla Buti 1k",
-     "price": 1.39,
+     "product_id": "99248",
+     "name": "Cebolla 2k",
+     "price": 2.98,
      "unit": "kg",
-     "unit_price": 1.39,
-     "url": "https://www.ahorramas.com/cebolla-buti-1k-99260.html",
-     "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw28b5e445/Assets/099260_C1C1/large/3/f/b/c/3fbcf7e32e8ed3dc55e622b1f4d86ae1bb335a91_1d661dd60427d1692b0d9d77373add9db8332db7_099260_C1C1.png?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
+     "unit_price": 1.49,
+     "url": "https://www.ahorramas.com/cebolla-2k-99248.html",
+     "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw3a5d878b/Assets/099248/large/7/3/f/4/73f4a2697f584582980a64ca6607b5e73d096e09_f530c406bffe1a73577e974a87f6d73aab709553_099248.png?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1815,7 +1827,7 @@
      "image": "https://prod-mercadona.imgix.net/images/b41923237e0611a8847a8b3c38e8abea.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 1 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "11421",
@@ -1827,7 +1839,7 @@
      "image": "https://www.dia.es/product_images/11421/11421_ISO_0_ES.jpg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "73734",
@@ -1851,7 +1863,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw362bf676/Assets/068717_C1C1/large/c/f/2/b/cf2bddba02844faf456125d5c8dbe2653763c2f2_068717_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1872,19 +1884,19 @@
      "image": "https://prod-mercadona.imgix.net/images/fea380fa4ffc015ccfd6e774ff0986bd.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 1.2 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "261371",
-     "name": "Pechuga de pollo entera formato familiar Selección de Dia 1.25 Kg aprox.",
-     "price": 8.36,
+     "name": "Pechuga de pollo entera formato familiar Selección de Dia 1.3 Kg aprox.",
+     "price": 8.7,
      "unit": "kg",
      "unit_price": 6.69,
      "url": "https://www.dia.es/carnes/pollo/p/261371",
      "image": "https://www.dia.es/product_images/261371/261371_ISO_0_ES.jpg",
      "brand": "Selección de Dia",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "57702",
@@ -1896,7 +1908,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/05/05_69/577_pack_2_0_es_es_pechuga_de_pollo_finas_lonchas_2025_cw36.png",
      "brand": "LA TABLA®",
      "format": "150 g unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "23871",
@@ -1917,10 +1929,10 @@
      "unit": "kg",
      "unit_price": 6.2,
      "url": "https://www.ahorramas.com/pechuga-de-pollo-entera-xxl-alipende-11kg-aproximadamente-26211.html",
-     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dwa27085dc/images/weight.svg",
+     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dw018074cb/images/weight.svg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1941,7 +1953,7 @@
      "image": "https://prod-mercadona.imgix.net/images/2781547566ca8d299f1e2e0d9cdccd4f.jpeg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Bandeja 0.5 kg",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "261238",
@@ -1953,7 +1965,7 @@
      "image": "https://www.dia.es/product_images/261238/261238_ISO_0_ES.jpg",
      "brand": "Selección de Dia",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "681260",
@@ -1970,14 +1982,14 @@
     "ahorramas": {
      "product_id": "10810",
      "name": "Preparado de carne picada de pollo 500g",
-     "price": 2.99,
+     "price": 3.99,
      "unit": "kg",
-     "unit_price": 5.98,
+     "unit_price": 7.98,
      "url": "https://www.ahorramas.com/preparado-de-carne-picada-de-pollo-500g-10810.html",
-     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dwef71f3e6/images/attributes/sinGluten.svg",
+     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dw07142189/images/attributes/sinGluten.svg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -1998,7 +2010,7 @@
      "image": "https://prod-mercadona.imgix.net/images/8169558ae5888d1de5b676bef2853d9d.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "72170",
@@ -2010,7 +2022,7 @@
      "image": "https://www.dia.es/product_images/72170/72170_ISO_0_ES.jpg",
      "brand": "Dia Mari Marinera",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "819800",
@@ -2022,7 +2034,7 @@
      "image": "https://s7g10.scene7.com/is/image/aldinord/8198_pack_0_0_es_es_pescadilla_720g_2025_cw21",
      "brand": "GOLDEN SEAFOOD®",
      "format": "720 g unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "72928-FILETES",
@@ -2043,10 +2055,10 @@
      "unit": "kg",
      "unit_price": 8.83,
      "url": "https://www.ahorramas.com/filete-de-merluza-antonioricardo-sin-piel-marca-600g-96687.html",
-     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dw5d91d9cb/images/attributes/congelado.svg",
+     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dwadc1f3e6/images/attributes/congelado.svg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -2067,7 +2079,7 @@
      "image": "https://prod-mercadona.imgix.net/images/e9984763951d5050c403b877a78dcd34.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Garrafa 8 l",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "26996",
@@ -2079,7 +2091,7 @@
      "image": "https://www.dia.es/product_images/26996/26996_ISO_0_ES.jpg",
      "brand": "Dia",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "16900",
@@ -2091,7 +2103,7 @@
      "image": "https://s7g10.scene7.com/is/image/aldinord/169_pack_0_0_es_es_agua_mineral_sport_2026_cw216019930_pack_0_0_es_es_agua_mineral_sport_2026_cw21",
      "brand": "AQUA®",
      "format": "330 ml unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "538348",
@@ -2115,7 +2127,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw196d49ad/Assets/064183_C1C1/large/c/a/f/8/caf8e224207e896241dfc0bebff9e71df3d7106d_064183_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -2136,7 +2148,7 @@
      "image": "https://prod-mercadona.imgix.net/images/8629429b287c46d53db4df0f83fee72a.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Paquete 1 ud",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "276676",
@@ -2148,7 +2160,7 @@
      "image": "https://www.dia.es/product_images/276676/276676_ISO_0_ES.jpg",
      "brand": "Dia La Llama",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "36141",
@@ -2169,10 +2181,10 @@
      "unit": "ud",
      "unit_price": 0.2,
      "url": "https://www.ahorramas.com/papel-higienico-lanta-12-rollos-73039.html",
-     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dwb170236d/images/attributes/bioEcoOrganico.svg",
+     "image": "https://www.ahorramas.com/on/demandware.static/Sites-Ahorramas-Site/-/default/dwa46145e5/images/attributes/bioEcoOrganico.svg",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   },
@@ -2193,7 +2205,7 @@
      "image": "https://prod-mercadona.imgix.net/images/3e62ec30bdde1f0ec0cb84da981affcd.jpg?fit=crop&h=300&w=300",
      "brand": null,
      "format": "Botella 1.3 l",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "dia": {
      "product_id": "151954",
@@ -2205,7 +2217,7 @@
      "image": "https://www.dia.es/product_images/151954/151954_ISO_0_ES.jpg",
      "brand": "Flota",
      "format": null,
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "aldi": {
      "product_id": "601226000",
@@ -2217,7 +2229,7 @@
      "image": "https://s7g10.scene7.com/is/image/aldinord/6012260_pack_0_0_es_es_lavavajillas_diluido_2026_cw16",
      "brand": "POWER FORCE®",
      "format": "1,3 l unidad",
-     "fecha": "2026-12-09"
+     "fecha": "2026-12-10"
     },
     "alcampo": {
      "product_id": "42492",
@@ -2241,7 +2253,7 @@
      "image": "https://www.ahorramas.com/dw/image/v2/BFNH_PRD/on/demandware.static/-/Sites-ahorramas-master/default/dw8679fc11/Assets/043268_C1C1/large/e/5/9/d/e59d8b766f807e8f09bbcf549793a9cc4e52a316_043268_C1C1.jpg?sw=400&sh=900&sm=fit&sw=260&sh=260&sm=fit",
      "brand": null,
      "format": null,
-     "fecha": "2026-12-07"
+     "fecha": "2026-12-10"
     }
    }
   }
