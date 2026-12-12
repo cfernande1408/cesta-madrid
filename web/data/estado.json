@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T22:04:25+00:00",
+ "generado": "2026-12-12T20:51:23+00:00",
  "supermercados": {
   "mercadona": {
    "id": "mercadona",
@@ -8,7 +8,7 @@
    "mensaje": null,
    "muestra": null,
    "encontrados": 34,
-   "duracion_s": 159.6
+   "duracion_s": 154.4
   },
   "dia": {
    "id": "dia",
@@ -26,7 +26,7 @@
    "mensaje": null,
    "muestra": null,
    "encontrados": 25,
-   "duracion_s": 191.1
+   "duracion_s": 191.8
   },
   "alcampo": {
    "id": "alcampo",
@@ -36,7 +36,7 @@
    "muestra": null,
    "http": 202,
    "encontrados": 6,
-   "duracion_s": 42.3
+   "duracion_s": 42.2
   },
   "ahorramas": {
    "id": "ahorramas",
@@ -45,7 +45,7 @@
    "mensaje": null,
    "muestra": null,
    "encontrados": 34,
-   "duracion_s": 147.7
+   "duracion_s": 160.4
   }
  },
  "articulos": {
@@ -66,7 +66,7 @@
     "elegido": "Leche semidesnatada"
    },
    "ahorramas": {
-    "resultados": 26,
+    "resultados": 25,
     "validos": 12,
     "elegido": "Leche semidesnatada Alipende 1L"
    }
@@ -118,11 +118,6 @@
      }
     ]
    },
-   "alcampo": {
-    "resultados": 49,
-    "validos": 30,
-    "elegido": "AUCHAN Huevos de gallinas sueltas en el gallinero clase M y cat. A 30 uds. Producto Alcampo"
-   },
    "ahorramas": {
     "resultados": 21,
     "validos": 14,
@@ -144,11 +139,6 @@
     "resultados": 5,
     "validos": 4,
     "elegido": "Yogur natural"
-   },
-   "alcampo": {
-    "resultados": 50,
-    "validos": 15,
-    "elegido": "AUCHAN Yogur natural 4 x 125 g. Producto Alcampo"
    },
    "ahorramas": {
     "resultados": 50,
@@ -172,6 +162,11 @@
     "validos": 2,
     "elegido": "Mantequilla ligera"
    },
+   "alcampo": {
+    "resultados": 50,
+    "validos": 35,
+    "elegido": "HARMONY Pastilla de mantequilla con sal 250 g."
+   },
    "ahorramas": {
     "resultados": 24,
     "validos": 18,
@@ -193,6 +188,11 @@
     "resultados": 6,
     "validos": 6,
     "elegido": "Queso rallado especial para fundir"
+   },
+   "alcampo": {
+    "resultados": 47,
+    "validos": 41,
+    "elegido": "Queso rallado en hilo, especial para fundir OGGI 200 g."
    },
    "ahorramas": {
     "resultados": 16,
@@ -217,8 +217,8 @@
     "elegido": "Aceite de oliva virgen extra"
    },
    "ahorramas": {
-    "resultados": 27,
-    "validos": 21,
+    "resultados": 28,
+    "validos": 22,
     "elegido": "Aceite de oliva virgen extra Hacienda Inmaculada 5l"
    }
   },
@@ -482,11 +482,6 @@
     "elegido": null,
     "descartados": []
    },
-   "alcampo": {
-    "resultados": 33,
-    "validos": 13,
-    "elegido": "PRODUCTO ALCAMPO Harina de trigo 1kg"
-   },
    "ahorramas": {
     "resultados": 7,
     "validos": 4,
@@ -508,11 +503,6 @@
     "resultados": 1,
     "validos": 1,
     "elegido": "Galletas María Dorada"
-   },
-   "alcampo": {
-    "resultados": 47,
-    "validos": 16,
-    "elegido": "FAMILY BISCUITS Maria Dorada Galletas 800 g."
    },
    "ahorramas": {
     "resultados": 11,
@@ -536,11 +526,6 @@
     "validos": 3,
     "elegido": "Pan de molde blanco"
    },
-   "alcampo": {
-    "resultados": 50,
-    "validos": 13,
-    "elegido": "PRODUCTO ALCAMPO Pan de molde blanco con corteza 1000 g."
-   },
    "ahorramas": {
     "resultados": 49,
     "validos": 17,
@@ -554,7 +539,7 @@
     "elegido": "Plátano macho"
    },
    "dia": {
-    "resultados": 47,
+    "resultados": 46,
     "validos": 14,
     "elegido": "Plátano macho para freír granel 1 Kg aprox."
    },
@@ -563,11 +548,6 @@
     "validos": 0,
     "elegido": null,
     "descartados": []
-   },
-   "alcampo": {
-    "resultados": 50,
-    "validos": 7,
-    "elegido": "Plátano Canario IGP extra bolsa."
    },
    "ahorramas": {
     "resultados": 33,
@@ -591,9 +571,14 @@
     "validos": 2,
     "elegido": "Manzana"
    },
+   "alcampo": {
+    "resultados": 50,
+    "validos": 33,
+    "elegido": "Manzanas gala 1 kg."
+   },
    "ahorramas": {
-    "resultados": 41,
-    "validos": 20,
+    "resultados": 42,
+    "validos": 21,
     "elegido": "Manzana golden bolsa 1,5k"
    }
   },
@@ -613,6 +598,11 @@
     "validos": 1,
     "elegido": "Naranjas de mesa"
    },
+   "alcampo": {
+    "resultados": 50,
+    "validos": 7,
+    "elegido": "Naranjas, malla 5 kg."
+   },
    "ahorramas": {
     "resultados": 48,
     "validos": 3,
@@ -627,13 +617,18 @@
    },
    "dia": {
     "resultados": 50,
-    "validos": 17,
+    "validos": 18,
     "elegido": "Tomate ensalada granel 1 Kg aprox."
    },
    "aldi": {
     "resultados": 1,
     "validos": 1,
     "elegido": "Tomate pera"
+   },
+   "alcampo": {
+    "resultados": 49,
+    "validos": 21,
+    "elegido": "Tomate ensalada al peso."
    },
    "ahorramas": {
     "resultados": 48,
@@ -658,8 +653,13 @@
     "elegido": null,
     "descartados": []
    },
+   "alcampo": {
+    "resultados": 50,
+    "validos": 15,
+    "elegido": "Patatas malla de 5 kg."
+   },
    "ahorramas": {
-    "resultados": 49,
+    "resultados": 50,
     "validos": 6,
     "elegido": "Patata malla 5kg"
    }
@@ -682,7 +682,7 @@
     "descartados": []
    },
    "ahorramas": {
-    "resultados": 13,
+    "resultados": 14,
     "validos": 7,
     "elegido": "Cebolla 2k"
    }
