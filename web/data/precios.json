@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-16T01:19:45+00:00",
+ "generado": "2026-12-16T16:04:21+00:00",
  "supermercados": [
   {
    "id": "mercadona",
    "nombre": "Mercadona",
    "ok": true,
    "parcial": false,
-   "actualizado": "2026-12-16T01:19:45+00:00",
+   "actualizado": "2026-12-16T16:04:21+00:00",
    "encontrados": 34
   },
   {
@@ -14,15 +14,15 @@
    "nombre": "Dia",
    "ok": true,
    "parcial": false,
-   "actualizado": "2026-12-16T01:19:45+00:00",
+   "actualizado": "2026-12-16T16:04:21+00:00",
    "encontrados": 34
   },
   {
    "id": "aldi",
    "nombre": "Aldi",
    "ok": true,
-   "parcial": true,
-   "actualizado": "2026-12-16T01:19:45+00:00",
+   "parcial": false,
+   "actualizado": "2026-12-16T16:04:21+00:00",
    "encontrados": 24
   },
   {
@@ -30,7 +30,7 @@
    "nombre": "Alcampo",
    "ok": true,
    "parcial": true,
-   "actualizado": "2026-12-16T01:19:45+00:00",
+   "actualizado": "2026-12-16T16:04:21+00:00",
    "encontrados": 34
   },
   {
@@ -38,7 +38,7 @@
    "nombre": "Ahorramás",
    "ok": true,
    "parcial": false,
-   "actualizado": "2026-12-16T01:19:45+00:00",
+   "actualizado": "2026-12-16T16:04:21+00:00",
    "encontrados": 34
   }
  ],
@@ -222,7 +222,7 @@
      "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/1291ca60-b9f1-4452-810e-540e92ccaf69/300x300.jpg",
      "brand": "PRODUCTO ALCAMPO",
      "format": "30 por envase",
-     "fecha": "2026-12-11"
+     "fecha": "2026-12-16"
     },
     "ahorramas": {
      "product_id": "31201",
@@ -291,7 +291,7 @@
      "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/9a5a424b-2e1a-4bdd-863b-c75e12087d18/300x300.jpg",
      "brand": "PRODUCTO ALCAMPO",
      "format": "500g",
-     "fecha": "2026-12-11"
+     "fecha": "2026-12-16"
     },
     "ahorramas": {
      "product_id": "88166",
@@ -453,15 +453,15 @@
    "cantidad": 1.0,
    "ofertas": {
     "mercadona": {
-     "product_id": "4717",
+     "product_id": "14727",
      "name": "Aceite de oliva virgen extra Hacendado",
-     "price": 11.0,
+     "price": 17.0,
      "unit": "l",
-     "unit_price": 3.667,
-     "url": "https://tienda.mercadona.es/product/4717/aceite-oliva-virgen-extra-hacendado-garrafa",
-     "image": "https://prod-mercadona.imgix.net/images/bda0f6a8c3a5f96a424b98c0df93f2e8.jpg?fit=crop&h=300&w=300",
+     "unit_price": 3.4,
+     "url": "https://tienda.mercadona.es/product/14727/aceite-oliva-virgen-extra-hacendado-garrafa",
+     "image": "https://prod-mercadona.imgix.net/images/d105eae1cdad8c7e60beda10566a5381.jpg?fit=crop&h=300&w=300",
      "brand": null,
-     "format": "Garrafa 3 l",
+     "format": "Garrafa 5 l",
      "fecha": "2026-12-16"
     },
     "dia": {
@@ -1050,7 +1050,7 @@
      "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/2e0700b5-21ef-4327-be5b-5c42fe49d43f/300x300.jpg",
      "brand": "PRODUCTO ECONÓMICO ALCAMPO",
      "format": "390g",
-     "fecha": "2026-12-10"
+     "fecha": "2026-12-16"
     },
     "ahorramas": {
      "product_id": "54138",
@@ -1107,7 +1107,7 @@
      "image": "https://prd.an-pcm.com/dam/asset-migration/IMA/products/09/09_82/5222_pack_0_0_es_es_atun_en_aceite_de_girasol_2019_CW40.png",
      "brand": "SAL DE PLATA®",
      "format": "650 g peso esc. unidad",
-     "fecha": "2026-12-14"
+     "fecha": "2026-12-16"
     },
     "alcampo": {
      "product_id": "905338",
@@ -1119,7 +1119,7 @@
      "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/e97da62a-9965-408b-a962-d94b7a055184/300x300.jpg",
      "brand": "BAYMAR",
      "format": "950g",
-     "fecha": "2026-12-10"
+     "fecha": "2026-12-16"
     },
     "ahorramas": {
      "product_id": "83612",
@@ -1181,14 +1181,14 @@
     "alcampo": {
      "product_id": "839208",
      "name": "PRODUCTO ECONÓMICO ALCAMPO Café molido mezcla 250 g",
-     "price": 2.33,
+     "price": 2.37,
      "unit": "kg",
-     "unit_price": 9.32,
+     "unit_price": 9.48,
      "url": "https://www.compraonline.alcampo.es/products/producto-economico-alcampo-cafe-molido-mezcla-250-g/839208",
      "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/b29d029a-1896-4afa-ae28-4775ea10f759/300x300.jpg",
      "brand": "PRODUCTO ECONÓMICO ALCAMPO",
      "format": "250g",
-     "fecha": "2026-12-10"
+     "fecha": "2026-12-16"
     },
     "ahorramas": {
      "product_id": "48072",
@@ -1236,16 +1236,16 @@
      "fecha": "2026-12-16"
     },
     "alcampo": {
-     "product_id": "13662",
-     "name": "AZUCARERA Azúcar blanco 1 kg",
-     "price": 0.9,
+     "product_id": "197879",
+     "name": "PRODUCTO ALCAMPO Azúcar blanco 1 Kg.",
+     "price": 0.85,
      "unit": "kg",
-     "unit_price": 0.9,
-     "url": "https://www.compraonline.alcampo.es/products/azucarera-azucar-blanco-1-kg/13662",
-     "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/246f47ee-b72e-4828-be65-1e0826d0cfa0/300x300.jpg",
-     "brand": "AZUCARERA",
+     "unit_price": 0.85,
+     "url": "https://www.compraonline.alcampo.es/products/producto-alcampo-azucar-blanco-1-kg/197879",
+     "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/648bee20-6e6f-4654-8049-9e71b2b06c1c/300x300.jpg",
+     "brand": "PRODUCTO ALCAMPO",
      "format": "1000g",
-     "fecha": "2026-12-10"
+     "fecha": "2026-12-16"
     },
     "ahorramas": {
      "product_id": "54770",
@@ -1533,13 +1533,13 @@
      "fecha": "2026-12-16"
     },
     "dia": {
-     "product_id": "42085",
-     "name": "Manzana granny granel 800 g aprox.",
-     "price": 1.59,
+     "product_id": "171233",
+     "name": "Manzana Golden 1 Kg",
+     "price": 1.49,
      "unit": "kg",
-     "unit_price": 1.99,
-     "url": "https://www.dia.es/frutas/manzanas-y-peras/p/42085",
-     "image": "https://www.dia.es/product_images/42085/42085_ISO_0_ES.jpg",
+     "unit_price": 1.49,
+     "url": "https://www.dia.es/frutas/manzanas-y-peras/p/171233",
+     "image": "https://www.dia.es/product_images/171233/171233_ISO_0_ES.jpg",
      "brand": null,
      "format": null,
      "fecha": "2026-12-16"
@@ -1659,13 +1659,13 @@
      "fecha": "2026-12-16"
     },
     "dia": {
-     "product_id": "110",
-     "name": "Tomate ensalada granel 1 Kg aprox.",
-     "price": 1.85,
+     "product_id": "191011",
+     "name": "Tomate pera bandeja 500 g",
+     "price": 1.11,
      "unit": "kg",
-     "unit_price": 1.85,
-     "url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/110",
-     "image": "https://www.dia.es/product_images/110/110_ISO_0_ES.jpg",
+     "unit_price": 2.22,
+     "url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/191011",
+     "image": "https://www.dia.es/product_images/191011/191011_ISO_0_ES.jpg",
      "brand": null,
      "format": null,
      "fecha": "2026-12-16"
@@ -1730,9 +1730,9 @@
     "dia": {
      "product_id": "296356",
      "name": "Patatas 4 Kg",
-     "price": 2.99,
+     "price": 4.49,
      "unit": "kg",
-     "unit_price": 0.75,
+     "unit_price": 1.12,
      "url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/296356",
      "image": "https://www.dia.es/product_images/296356/296356_ISO_0_ES.jpg",
      "brand": null,
@@ -1844,9 +1844,9 @@
     "dia": {
      "product_id": "11421",
      "name": "Zanahoria 1 Kg",
-     "price": 1.19,
+     "price": 0.95,
      "unit": "kg",
-     "unit_price": 1.19,
+     "unit_price": 0.95,
      "url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/11421",
      "image": "https://www.dia.es/product_images/11421/11421_ISO_0_ES.jpg",
      "brand": null,
