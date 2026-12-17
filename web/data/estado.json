@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T16:04:21+00:00",
+ "generado": "2026-12-17T11:45:19+00:00",
  "supermercados": {
   "mercadona": {
    "id": "mercadona",
@@ -8,7 +8,7 @@
    "mensaje": null,
    "muestra": null,
    "encontrados": 34,
-   "duracion_s": 189.5
+   "duracion_s": 154.0
   },
   "dia": {
    "id": "dia",
@@ -26,7 +26,7 @@
    "mensaje": null,
    "muestra": null,
    "encontrados": 24,
-   "duracion_s": 182.2
+   "duracion_s": 183.0
   },
   "alcampo": {
    "id": "alcampo",
@@ -36,7 +36,7 @@
    "muestra": null,
    "http": 202,
    "encontrados": 6,
-   "duracion_s": 42.0
+   "duracion_s": 42.2
   },
   "ahorramas": {
    "id": "ahorramas",
@@ -45,7 +45,7 @@
    "mensaje": null,
    "muestra": null,
    "encontrados": 34,
-   "duracion_s": 155.0
+   "duracion_s": 164.4
   }
  },
  "articulos": {
@@ -118,11 +118,6 @@
      }
     ]
    },
-   "alcampo": {
-    "resultados": 49,
-    "validos": 29,
-    "elegido": "AUCHAN Huevos de gallinas sueltas en el gallinero clase M y cat. A 30 uds. Producto Alcampo"
-   },
    "ahorramas": {
     "resultados": 21,
     "validos": 14,
@@ -144,11 +139,6 @@
     "resultados": 5,
     "validos": 4,
     "elegido": "Yogur natural"
-   },
-   "alcampo": {
-    "resultados": 50,
-    "validos": 15,
-    "elegido": "AUCHAN Yogur natural 4 x 125 g. Producto Alcampo"
    },
    "ahorramas": {
     "resultados": 50,
@@ -172,6 +162,11 @@
     "validos": 2,
     "elegido": "Mantequilla ligera"
    },
+   "alcampo": {
+    "resultados": 50,
+    "validos": 35,
+    "elegido": "HARMONY Pastilla de mantequilla con sal 250 g."
+   },
    "ahorramas": {
     "resultados": 25,
     "validos": 18,
@@ -194,6 +189,11 @@
     "validos": 5,
     "elegido": "Queso rallado emmental"
    },
+   "alcampo": {
+    "resultados": 47,
+    "validos": 41,
+    "elegido": "Queso rallado en hilo, especial para fundir OGGI 200 g."
+   },
    "ahorramas": {
     "resultados": 17,
     "validos": 6,
@@ -212,8 +212,8 @@
     "elegido": "Aceite de oliva virgen extra Dia La Almazara del Olivar 3 L"
    },
    "aldi": {
-    "resultados": 6,
-    "validos": 5,
+    "resultados": 5,
+    "validos": 4,
     "elegido": "Aceite de oliva virgen extra"
    },
    "ahorramas": {
@@ -392,11 +392,6 @@
     "validos": 6,
     "elegido": "Tomate frito en brick"
    },
-   "alcampo": {
-    "resultados": 50,
-    "validos": 45,
-    "elegido": "PRODUCTO ECONÓMICO ALCAMPO Tomate frito elaborado sin gluten brik de 390 g."
-   },
    "ahorramas": {
     "resultados": 29,
     "validos": 22,
@@ -419,11 +414,6 @@
     "validos": 3,
     "elegido": "Atún en aceite de girasol"
    },
-   "alcampo": {
-    "resultados": 50,
-    "validos": 50,
-    "elegido": "BAYMAR Atún en aceite de girasol en bolsa 1 kg."
-   },
    "ahorramas": {
     "resultados": 18,
     "validos": 12,
@@ -445,11 +435,6 @@
     "resultados": 2,
     "validos": 2,
     "elegido": "Café molido Gold"
-   },
-   "alcampo": {
-    "resultados": 49,
-    "validos": 48,
-    "elegido": "PRODUCTO ECONÓMICO ALCAMPO Café molido mezcla 250 g"
    },
    "ahorramas": {
     "resultados": 24,
@@ -474,11 +459,6 @@
     "elegido": null,
     "descartados": []
    },
-   "alcampo": {
-    "resultados": 6,
-    "validos": 4,
-    "elegido": "PRODUCTO ALCAMPO Azúcar blanco 1 Kg."
-   },
    "ahorramas": {
     "resultados": 4,
     "validos": 3,
@@ -502,6 +482,11 @@
     "elegido": null,
     "descartados": []
    },
+   "alcampo": {
+    "resultados": 33,
+    "validos": 13,
+    "elegido": "PRODUCTO ALCAMPO Harina de trigo 1kg"
+   },
    "ahorramas": {
     "resultados": 7,
     "validos": 4,
@@ -523,6 +508,11 @@
     "resultados": 1,
     "validos": 1,
     "elegido": "Galletas María Dorada"
+   },
+   "alcampo": {
+    "resultados": 48,
+    "validos": 16,
+    "elegido": "FAMILY BISCUITS Maria Dorada Galletas 800 g."
    },
    "ahorramas": {
     "resultados": 12,
@@ -546,6 +536,11 @@
     "validos": 2,
     "elegido": "Pan de molde sin corteza"
    },
+   "alcampo": {
+    "resultados": 50,
+    "validos": 15,
+    "elegido": "PRODUCTO ALCAMPO Pan de molde blanco con corteza 1000 g."
+   },
    "ahorramas": {
     "resultados": 49,
     "validos": 17,
@@ -568,6 +563,11 @@
     "validos": 0,
     "elegido": null,
     "descartados": []
+   },
+   "alcampo": {
+    "resultados": 50,
+    "validos": 7,
+    "elegido": "Plátano Canario IGP extra bolsa."
    },
    "ahorramas": {
     "resultados": 33,
@@ -628,7 +628,7 @@
    },
    "dia": {
     "resultados": 50,
-    "validos": 15,
+    "validos": 17,
     "elegido": "Tomate pera bandeja 500 g"
    },
    "aldi": {
@@ -672,7 +672,7 @@
     "elegido": "Cebollas"
    },
    "dia": {
-    "resultados": 35,
+    "resultados": 34,
     "validos": 9,
     "elegido": "Cebolla malla 1 kg"
    },
