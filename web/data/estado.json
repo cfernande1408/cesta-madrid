@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T13:14:01+00:00",
+ "generado": "2027-01-01T13:45:33+00:00",
  "supermercados": {
   "mercadona": {
    "id": "mercadona",
@@ -8,7 +8,7 @@
    "mensaje": null,
    "muestra": null,
    "encontrados": 34,
-   "duracion_s": 153.5
+   "duracion_s": 154.1
   },
   "dia": {
    "id": "dia",
@@ -17,17 +17,16 @@
    "mensaje": null,
    "muestra": null,
    "encontrados": 34,
-   "duracion_s": 49.7
+   "duracion_s": 49.8
   },
   "aldi": {
    "id": "aldi",
    "nombre": "Aldi",
-   "errores": 4,
-   "mensaje": "HTTP 404 en /producto/macarrones-793500.html (se deja de consultar este súper en esta ejecución)",
-   "muestra": "<!DOCTYPE html><html lang=\"es\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" data-next-head=\"\"/><title data-next-head=\"\">Página no encontrada – ALDI España</title><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" data-next-head=\"\"/><meta name=\"description\" content=\"No hemos encontrado la página que buscas. Descubre nuestras ",
-   "http": 404,
-   "encontrados": 7,
-   "duracion_s": 71.4
+   "errores": 0,
+   "mensaje": null,
+   "muestra": null,
+   "encontrados": 24,
+   "duracion_s": 169.2
   },
   "alcampo": {
    "id": "alcampo",
@@ -46,13 +45,13 @@
    "mensaje": null,
    "muestra": null,
    "encontrados": 34,
-   "duracion_s": 141.1
+   "duracion_s": 147.6
   }
  },
  "articulos": {
   "leche-semidesnatada": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 10,
     "elegido": "Leche semidesnatada Hacendado"
    },
@@ -67,14 +66,14 @@
     "elegido": "Leche semidesnatada"
    },
    "ahorramas": {
-    "resultados": 26,
+    "resultados": 24,
     "validos": 12,
     "elegido": "Leche semidesnatada Alipende 1L"
    }
   },
   "leche-entera": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 10,
     "elegido": "Leche entera Hacendado"
    },
@@ -84,19 +83,19 @@
     "elegido": "Leche entera Dia Láctea 1 L"
    },
    "aldi": {
-    "resultados": 2,
-    "validos": 2,
+    "resultados": 3,
+    "validos": 3,
     "elegido": "Leche entera"
    },
    "ahorramas": {
-    "resultados": 23,
+    "resultados": 21,
     "validos": 15,
     "elegido": "Leche entera Alipende 1L"
    }
   },
   "huevos": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 7,
     "elegido": "Huevos"
    },
@@ -119,20 +118,15 @@
      }
     ]
    },
-   "alcampo": {
-    "resultados": 47,
-    "validos": 29,
-    "elegido": "AUCHAN Huevos de gallinas sueltas en el gallinero clase M y cat. A 30 uds. Producto Alcampo"
-   },
    "ahorramas": {
-    "resultados": 20,
+    "resultados": 19,
     "validos": 14,
     "elegido": "Huevos de gallinas sueltas en el gallinero Alipende 24u \"clase m\""
    }
   },
   "yogur-natural": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 2,
     "elegido": "Yogur natural Hacendado"
    },
@@ -141,20 +135,20 @@
     "validos": 2,
     "elegido": "Yogur natural Dia Láctea 6 x 125 g"
    },
-   "alcampo": {
-    "resultados": 50,
-    "validos": 16,
-    "elegido": "AUCHAN Yogur natural 4 x 125 g. Producto Alcampo"
+   "aldi": {
+    "resultados": 2,
+    "validos": 1,
+    "elegido": "Yogur natural"
    },
    "ahorramas": {
-    "resultados": 50,
+    "resultados": 48,
     "validos": 10,
     "elegido": "Yogur Alipende pack 6 natural"
    }
   },
   "mantequilla": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 7,
     "elegido": "Mantequilla con sal Hacendado"
    },
@@ -168,6 +162,11 @@
     "validos": 2,
     "elegido": "Mantequilla ligera"
    },
+   "alcampo": {
+    "resultados": 50,
+    "validos": 35,
+    "elegido": "HARMONY Pastilla de mantequilla con sal 250 g."
+   },
    "ahorramas": {
     "resultados": 25,
     "validos": 18,
@@ -176,7 +175,7 @@
   },
   "queso-rallado": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 5,
     "elegido": "Queso rallado especial fundir mezcla Hacendado"
    },
@@ -190,6 +189,11 @@
     "validos": 6,
     "elegido": "Queso rallado especial para fundir"
    },
+   "alcampo": {
+    "resultados": 46,
+    "validos": 40,
+    "elegido": "Queso rallado en hilo, especial para fundir OGGI 200 g."
+   },
    "ahorramas": {
     "resultados": 16,
     "validos": 6,
@@ -198,7 +202,7 @@
   },
   "aceite-oliva-virgen-extra": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 6,
     "elegido": "Aceite de oliva virgen extra Hacendado"
    },
@@ -220,7 +224,7 @@
   },
   "aceite-girasol": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 2,
     "elegido": "Aceite de girasol refinado 0,2º Hacendado"
    },
@@ -228,6 +232,12 @@
     "resultados": 28,
     "validos": 6,
     "elegido": "Aceite refinado de girasol Diasol 5 L"
+   },
+   "aldi": {
+    "resultados": 0,
+    "validos": 0,
+    "elegido": null,
+    "descartados": []
    },
    "ahorramas": {
     "resultados": 3,
@@ -237,7 +247,7 @@
   },
   "arroz-redondo": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 5,
     "elegido": "Arroz redondo Hacendado"
    },
@@ -245,6 +255,12 @@
     "resultados": 7,
     "validos": 5,
     "elegido": "Arroz redondo J.Sendra Dia Arrozona 1 Kg"
+   },
+   "aldi": {
+    "resultados": 0,
+    "validos": 0,
+    "elegido": null,
+    "descartados": []
    },
    "ahorramas": {
     "resultados": 11,
@@ -254,7 +270,7 @@
   },
   "macarrones": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 5,
     "elegido": "Macarrón Hacendado"
    },
@@ -262,6 +278,12 @@
     "resultados": 50,
     "validos": 5,
     "elegido": "Macarrones Dia Al Diante 1 Kg"
+   },
+   "aldi": {
+    "resultados": 0,
+    "validos": 0,
+    "elegido": null,
+    "descartados": []
    },
    "ahorramas": {
     "resultados": 15,
@@ -271,7 +293,7 @@
   },
   "espaguetis": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 5,
     "elegido": "Spaghetti Hacendado"
    },
@@ -279,6 +301,11 @@
     "resultados": 50,
     "validos": 9,
     "elegido": "Espagueti Dia Al Diante 1 Kg"
+   },
+   "aldi": {
+    "resultados": 2,
+    "validos": 2,
+    "elegido": "Spaghetti"
    },
    "ahorramas": {
     "resultados": 13,
@@ -288,7 +315,7 @@
   },
   "lentejas": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 5,
     "elegido": "Lenteja pardina Hacendado"
    },
@@ -296,6 +323,11 @@
     "resultados": 18,
     "validos": 11,
     "elegido": "Lentejas pardinas Dia Vegecampo 1 Kg"
+   },
+   "aldi": {
+    "resultados": 5,
+    "validos": 4,
+    "elegido": "Lenteja"
    },
    "ahorramas": {
     "resultados": 17,
@@ -305,7 +337,7 @@
   },
   "garbanzos-cocidos": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 3,
     "elegido": "Garbanzo cocido Hacendado"
    },
@@ -313,6 +345,11 @@
     "resultados": 20,
     "validos": 9,
     "elegido": "Garbanzos cocidos Dia Vegecampo 400 g"
+   },
+   "aldi": {
+    "resultados": 2,
+    "validos": 2,
+    "elegido": "Garbanzos cocidos extra"
    },
    "ahorramas": {
     "resultados": 14,
@@ -322,7 +359,7 @@
   },
   "tomate-triturado": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 2,
     "elegido": "Tomate triturado Hacendado"
    },
@@ -330,6 +367,11 @@
     "resultados": 3,
     "validos": 3,
     "elegido": "Tomate triturado Dia Vegecampo 800 g"
+   },
+   "aldi": {
+    "resultados": 2,
+    "validos": 2,
+    "elegido": "Tomate triturado extra"
    },
    "ahorramas": {
     "resultados": 15,
@@ -339,7 +381,7 @@
   },
   "tomate-frito": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 9,
     "elegido": "Tomate frito Hacendado"
    },
@@ -347,6 +389,11 @@
     "resultados": 25,
     "validos": 23,
     "elegido": "Tomate frito Dia Vegecampo 3 x 390 g"
+   },
+   "aldi": {
+    "resultados": 6,
+    "validos": 6,
+    "elegido": "Tomate frito en brick"
    },
    "ahorramas": {
     "resultados": 29,
@@ -356,7 +403,7 @@
   },
   "atun-aceite": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 7,
     "elegido": "Atún en aceite de girasol Hacendado"
    },
@@ -364,6 +411,11 @@
     "resultados": 14,
     "validos": 14,
     "elegido": "Atún claro en aceite de oliva Dia Mari Marinera 6 x 60 g"
+   },
+   "aldi": {
+    "resultados": 2,
+    "validos": 2,
+    "elegido": "Atún claro en aceite de girasol"
    },
    "ahorramas": {
     "resultados": 18,
@@ -373,7 +425,7 @@
   },
   "cafe-molido": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 10,
     "elegido": "Café molido fuerte Hacendado"
    },
@@ -381,6 +433,11 @@
     "resultados": 24,
     "validos": 19,
     "elegido": "Café molido mezcla Dia Cafetería 2 x 250 g"
+   },
+   "aldi": {
+    "resultados": 2,
+    "validos": 2,
+    "elegido": "Café molido Gold"
    },
    "ahorramas": {
     "resultados": 24,
@@ -390,7 +447,7 @@
   },
   "azucar": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 1,
     "elegido": "Azúcar blanco Hacendado"
    },
@@ -413,7 +470,7 @@
   },
   "harina-trigo": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 3,
     "elegido": "Harina de trigo grande Hacendado"
    },
@@ -436,7 +493,7 @@
   },
   "galletas-maria": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 3,
     "elegido": "Galletas María Hacendado"
    },
@@ -444,6 +501,11 @@
     "resultados": 10,
     "validos": 5,
     "elegido": "Galletas maría dorada Dia Galleteca 800 g"
+   },
+   "aldi": {
+    "resultados": 1,
+    "validos": 1,
+    "elegido": "Galletas María Dorada"
    },
    "ahorramas": {
     "resultados": 12,
@@ -453,7 +515,7 @@
   },
   "pan-molde": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 7,
     "elegido": "Pan de molde blanco familiar Hacendado"
    },
@@ -461,6 +523,11 @@
     "resultados": 22,
     "validos": 6,
     "elegido": "Pan de molde blanco El Molino de Dia 820 g"
+   },
+   "aldi": {
+    "resultados": 2,
+    "validos": 2,
+    "elegido": "Pan de molde sin corteza"
    },
    "ahorramas": {
     "resultados": 48,
@@ -470,7 +537,7 @@
   },
   "platanos": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 3,
     "elegido": "Plátano de Canarias IGP"
    },
@@ -478,6 +545,12 @@
     "resultados": 44,
     "validos": 13,
     "elegido": "Plátano de canarias 1 Kg aprox."
+   },
+   "aldi": {
+    "resultados": 0,
+    "validos": 0,
+    "elegido": null,
+    "descartados": []
    },
    "ahorramas": {
     "resultados": 33,
@@ -487,7 +560,7 @@
   },
   "manzanas": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 8,
     "elegido": "Manzanas Golden"
    },
@@ -509,7 +582,7 @@
   },
   "naranjas": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 4,
     "elegido": "Naranjas"
    },
@@ -517,6 +590,11 @@
     "resultados": 50,
     "validos": 7,
     "elegido": "Naranja de mesa malla 2 Kg"
+   },
+   "aldi": {
+    "resultados": 2,
+    "validos": 2,
+    "elegido": "Naranja de mesa"
    },
    "ahorramas": {
     "resultados": 48,
@@ -526,7 +604,7 @@
   },
   "tomates": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 19,
     "elegido": "Tomate pera"
    },
@@ -534,6 +612,11 @@
     "resultados": 50,
     "validos": 18,
     "elegido": "Tomate canario malla 750 g"
+   },
+   "aldi": {
+    "resultados": 1,
+    "validos": 1,
+    "elegido": "Tomate negro"
    },
    "ahorramas": {
     "resultados": 48,
@@ -543,13 +626,13 @@
   },
   "patatas": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 12,
     "elegido": "Patatas"
    },
    "dia": {
     "resultados": 50,
-    "validos": 8,
+    "validos": 7,
     "elegido": "Patatas 4 Kg"
    },
    "aldi": {
@@ -559,14 +642,14 @@
     "descartados": []
    },
    "ahorramas": {
-    "resultados": 49,
+    "resultados": 48,
     "validos": 6,
     "elegido": "Patata malla 5kg"
    }
   },
   "cebollas": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 12,
     "elegido": "Cebollas"
    },
@@ -575,10 +658,10 @@
     "validos": 9,
     "elegido": "Cebolla malla 1 kg"
    },
-   "alcampo": {
-    "resultados": 50,
-    "validos": 13,
-    "elegido": "Cebolla malla de 2 kg."
+   "aldi": {
+    "resultados": 1,
+    "validos": 1,
+    "elegido": "Cebolla guarnición"
    },
    "ahorramas": {
     "resultados": 14,
@@ -588,7 +671,7 @@
   },
   "zanahorias": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 6,
     "elegido": "Zanahorias"
    },
@@ -602,11 +685,6 @@
     "validos": 1,
     "elegido": "Zanahoria"
    },
-   "alcampo": {
-    "resultados": 49,
-    "validos": 18,
-    "elegido": "Zanahoria bolsa de1 kg."
-   },
    "ahorramas": {
     "resultados": 10,
     "validos": 5,
@@ -615,7 +693,7 @@
   },
   "pechuga-pollo": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 8,
     "elegido": "Pechugas de pollo enteras congeladas"
    },
@@ -624,10 +702,10 @@
     "validos": 8,
     "elegido": "Pechuga de pollo entera formato familiar Selección de Dia 1.4 Kg aprox."
    },
-   "alcampo": {
-    "resultados": 50,
-    "validos": 23,
-    "elegido": "AUCHAN Pechuga pollo XXL. Producto Alcampo"
+   "aldi": {
+    "resultados": 4,
+    "validos": 4,
+    "elegido": "Pechuga de pollo formato familiar"
    },
    "ahorramas": {
     "resultados": 22,
@@ -637,7 +715,7 @@
   },
   "carne-picada": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 7,
     "elegido": "Preparado de carne picada cerdo"
    },
@@ -652,11 +730,6 @@
     "elegido": null,
     "descartados": []
    },
-   "alcampo": {
-    "resultados": 50,
-    "validos": 10,
-    "elegido": "EL POZO Bandeja con preparado de carne picada mixta (cerdo-vacuno), sin gluten ni lactosa 800 g."
-   },
    "ahorramas": {
     "resultados": 19,
     "validos": 1,
@@ -665,7 +738,7 @@
   },
   "merluza": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 10,
     "elegido": "Filetes de merluza del Cabo sin piel Hacendado ultracongelados"
    },
@@ -673,6 +746,16 @@
     "resultados": 5,
     "validos": 3,
     "elegido": "Filetes de merluza del cabo sin piel MSC Dia Mari Marinera 600 g"
+   },
+   "aldi": {
+    "resultados": 7,
+    "validos": 7,
+    "elegido": "Tronquitos de merluza"
+   },
+   "alcampo": {
+    "resultados": 33,
+    "validos": 20,
+    "elegido": "Merluza fina al corte. - Filetes"
    },
    "ahorramas": {
     "resultados": 10,
@@ -682,7 +765,7 @@
   },
   "agua-mineral": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 30,
     "elegido": "Agua mineral grande Aguadoy"
    },
@@ -690,6 +773,16 @@
     "resultados": 50,
     "validos": 40,
     "elegido": "Agua mineral Dia 5 L"
+   },
+   "aldi": {
+    "resultados": 3,
+    "validos": 1,
+    "elegido": "Agua mineral natural"
+   },
+   "alcampo": {
+    "resultados": 49,
+    "validos": 47,
+    "elegido": "FUENTE PRIMAVERA Agua mineral pack 6 uds. x 2 l."
    },
    "ahorramas": {
     "resultados": 12,
@@ -699,7 +792,7 @@
   },
   "papel-higienico": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 4,
     "elegido": "Papel higiénico doble hoja Bosque Verde"
    },
@@ -709,10 +802,17 @@
     "elegido": "Papel higiénico Dia La Llama 12 unidades"
    },
    "aldi": {
-    "resultados": 2,
+    "resultados": 3,
     "validos": 0,
     "elegido": null,
     "descartados": [
+     {
+      "nombre": "Papel higiénico  XXL",
+      "unidad": null,
+      "precio_unidad": null,
+      "unidad_original": "m-(metro)",
+      "motivo": "unidad ?"
+     },
      {
       "nombre": "Papel higiénico compacto",
       "unidad": null,
@@ -729,6 +829,11 @@
      }
     ]
    },
+   "alcampo": {
+    "resultados": 49,
+    "validos": 36,
+    "elegido": "RENOVA Papel higiénico Active 12 rollos"
+   },
    "ahorramas": {
     "resultados": 18,
     "validos": 12,
@@ -737,7 +842,7 @@
   },
   "lavavajillas-mano": {
    "mercadona": {
-    "resultados": 4371,
+    "resultados": 4365,
     "validos": 6,
     "elegido": "Lavavajillas a mano Bosque Verde"
    },
@@ -745,6 +850,16 @@
     "resultados": 8,
     "validos": 3,
     "elegido": "Lavavajillas Flota 1,1 L"
+   },
+   "aldi": {
+    "resultados": 4,
+    "validos": 4,
+    "elegido": "Lavavajillas a mano"
+   },
+   "alcampo": {
+    "resultados": 39,
+    "validos": 35,
+    "elegido": "PRODUCTO ECONÓMICO ALCAMPO Detergente lavavajillas a mano 4 l."
    },
    "ahorramas": {
     "resultados": 10,
